@@ -1,0 +1,10 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "winner": "Ada",
+    "roundCount": 2
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "candidates": [
+    "Ada",
+    "Bo",
+    "Cy"
+  ],
+  "ballots": [
+    [
+      "Ada"
+    ],
+    [
+      "Ada"
+    ],
+    [
+      "Bo"
+    ],
+    [
+      "Cy",
+      "Ada"
+    ]
+  ]
+}
