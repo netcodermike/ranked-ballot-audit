@@ -16,6 +16,8 @@ Replace `sample.json` with a JSON file following the same structure. The app pri
 
 Use unique candidate names and ranked lists with no duplicates. If the lowest count is tied, the later candidate in the supplied candidate list is eliminated. Empty ballots count as exhausted.
 
+Each round includes the votes needed for a strict majority of the non-exhausted ballots. When a tie decides the elimination, `eliminationTie` lists the tied candidates in the original candidate order.
+
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
